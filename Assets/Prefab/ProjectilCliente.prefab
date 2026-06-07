@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8382912421653694583}
   - component: {fileID: 1534506583911253390}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Tank_Shell
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -103,7 +103,8 @@ GameObject:
   - component: {fileID: 8041304700111510353}
   - component: {fileID: 3370874329513949522}
   - component: {fileID: 9060405922761462299}
-  m_Layer: 0
+  - component: {fileID: 6178542879644153441}
+  m_Layer: 6
   m_Name: ProjectilCliente
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -156,7 +157,7 @@ CircleCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -214,3 +215,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LifeTime
   lifeTime: 3
+--- !u!114 &6178542879644153441
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7216682898860970159}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37b4baf9fa64e9597a1180471e80a94c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnOnDestroy
+  prefab: {fileID: 1686113808684156924, guid: 25dd9ca76948d9542ad3c89e06e81fcc, type: 3}
